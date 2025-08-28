@@ -1,0 +1,278 @@
+/* ========== Reset & Base ========== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box; /* 안전한 레이아웃 계산 */
+}
+
+
+html, body {
+
+  width:100%; 
+  height: 100%;
+  margin: 0;
+    display: block;              /* flex 해제: 뷰포트 크기 이상으로 퍼지는 문제 방지 */
+ overflow-x: hidden;          /*혹시 모를 가로 스크롤 2차 방지 */
+
+ 
+ 
+  /* align-items: center;     수직 가운데 */
+  /* border:1px solid black; */
+}
+
+
+body{width:100%;}
+
+ul{list-style: none;}
+a{text-decoration: none; color:black; }
+button{background-color:#393B44;
+color:white;font-family: 'MBC1961M'; cursor: pointer;
+   width:150px; height: 50px; font-size: 20px; padding:10px;}
+
+
+/* ========== Header ========== */
+
+header{width: 100%; height: 200px; display: flex;
+ align-items: center;justify-content: space-around;
+z-index:50;text-align: center;
+  flex-wrap: wrap;            /* 줄바꿈 허용 */
+ /* border: 1PX solid black; */
+}
+
+
+/* ========== Nav (Hamburger) ========== */
+
+nav{
+  /* width:15%;  */
+  width: auto;
+  
+  height: 100%;font-family: 'MBC1961M';
+ }
+
+.button {
+  position: relative;
+  display: inline-block;
+}
+
+.button img {
+  width: 100px;
+  height: auto;
+  display: block;
+  margin-top:30px;
+  max-width: 100%;
+}
+
+.sub_list {
+  position: absolute;
+  top: 120px;
+  left: 0;
+  background-color: rgba(241, 243, 248, 0.95);
+  width: 200px;
+  padding: 10px;
+  list-style: none;
+  margin: 0;
+  display: none; /* 처음엔 숨김 */
+  z-index: 10;
+}
+
+.sub_list li {
+  margin: 30px 0;
+  font-size: 30px;
+  text-align: center;
+}
+
+/* 이미지에 마우스를 올렸을 때 메뉴 보이기 */
+.button:hover .sub_list {
+  display: block;
+}
+
+
+
+
+
+.main_manu{width:200px;
+            z-index: 1000;
+            /* background-color: aqua; */
+            padding:0;
+            
+            top:50px;
+            left:0;
+            width: 250px;}
+
+
+#main_logo{max-width: 60%; padding-left: 100px; }
+
+
+/* ========== Icon Area ========== */
+ /* 아이콘 : 사람, 장바구니  */
+ /* 고정폭 제거 -> 내용에 맞춰 줄바꿈 */
+.icon{width: 600px; 
+/* border: 1px solid black; */
+ display: flex; 
+ align-items: center;justify-content: center;
+   gap: 12px;
+  flex-wrap: wrap;
+  max-width: 100%;
+ } 
+
+.icon ul li {
+  position: relative;
+  display: inline-block;
+  margin-right: 10px;
+  font-family: 'MBC1961M';
+  font-size: 35px;
+}
+
+.icon button {font-family: 'MBC1961M';
+font-size: 28px;
+  width: 200px;
+ line-height:1; /* 텍스트 높이 조절 */
+height: 64px;
+   /* display: flex; */
+  align-items: center;
+  justify-content: center;
+ padding: 0; /* 불필요한 여백 제거 */
+  box-sizing: border-box;
+
+ }
+
+.icon button:hover{background-color: red;}
+
+
+.icon img{width:70px;height: 70px; /* 버튼과 높이 맞춤 */
+
+ max-width: 100%;
+margin-top:10px;
+  object-fit: contain;
+}
+
+.login-area {
+  position: relative;
+}
+
+.dropdown {
+
+  display: none;
+  position: absolute;
+  text-align: center;
+top: 100%; 
+  left: 0;
+
+  /* padding: 10px; */
+  width:160px;
+  height: 100px;
+  /* border: 1px solid black; */
+  z-index: 100;
+}
+
+.login-area:hover .dropdown {
+  display: block;
+
+}
+
+.dropdown li {
+  display: block; /* 각 항목을 세로로 나열 */
+  margin: 5px 0;
+}
+
+.dropdown li a:hover {
+ 
+  color: #D6E0F0
+ 
+  
+
+}
+
+  
+
+
+
+/* 글꼴 */
+@font-face {
+    font-family: 'SUIT-Regular';
+    src: url('https://fastly.jsdelivr.net/gh/projectnoonnu/noonfonts_suit@1.0/SUIT-Regular.woff2') format('woff2');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'KCC-DodamdodamR';
+    src: url('https://fastly.jsdelivr.net/gh/projectnoonnu/noonfonts_2302@1.0/KCC-DodamdodamR.woff2') format('woff2');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'MBC1961M';
+    src: url('https://fastly.jsdelivr.net/gh/projectnoonnu/noonfonts_2304-01@1.0/MBC1961M.woff2') format('woff2');
+    font-weight: normal;
+    font-style: normal;
+}
+
+
+
+
+
+
+
+
+/* footer */
+
+footer{width:100%; height:400px; background-color: #8D93AB;}
+
+figure {width:350px; overflow: hidden; }
+
+
+footer img{width:50px;}
+
+
+.snaps {
+  display: flex; height:150px;
+  align-items: center; /* 수직 가운데 정렬 */
+  justify-content: center;
+  /* gap: 50px; 항목 간 간격 */
+  
+  font-family: 'MBC1961M';
+  font-size: 30px;
+  /* border: 1px solid black; */
+
+
+}
+
+.snaps button {
+  font-size: 30px;
+  padding: 10px 20px;
+}
+
+
+.snaps li {
+  cursor: pointer;
+  text-align: center;
+  /* border: 1px solid black; */
+  
+  position: relative;
+  width:250px;
+}
+.webling {
+  position: absolute;
+   margin-top: 20px;
+
+
+}
+
+.webling img{
+  width:100px;
+}
+
+.sns{
+  text-align: right;
+  margin-top: 20px; margin-right:50px;
+}
+
+.sns a{padding-right:20px;}
+
+
+.site{text-align: center;  font-family: 'SUIT-Regular'; 
+background-color: black;color:white; padding:10px; height: 80px; width:100%;}
+
+

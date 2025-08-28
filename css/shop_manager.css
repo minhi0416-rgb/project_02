@@ -1,0 +1,43 @@
+header{
+    background-color: #393B44
+;
+}
+
+
+
+
+@media screen and (max-width:1024px) and (min-width:768px) 
+{
+    body{background-color:brown;
+    width: 1024px;
+    }
+
+}
+
+@media screen and (max-width:767px)
+{
+    body{background-color: skyblue;
+    width:768px;
+    }
+
+   
+    
+} 
+
+
+
+.icon button{
+    background-color: red;
+}
+
+.icon img{background-color:#F1F3F8 ;}
+
+.card
+
+{width:100px;
+
+border: 1px solid black;
+
+}
+
+.card img {width: 100px;}

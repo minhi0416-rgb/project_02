@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>굿즈샵</title>
+    <link rel="stylesheet" href="./css/index.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+   
+
+</head>
+<body>
+    <!-- header 머리말, 로고, 제목, 내비게이션  -->
+    <header> 
+       
+     <!--nav : 내비게이션, (main)메뉴, 링크목록 : 심플한 목록 정리-->
+
+
+<nav>
+  <div class="button">
+    <img src="./img/menu_tools_icon.png" alt="햄버거">
+    <ul class="sub_list">
+      <li><a href="#">포토북</a></li>
+                        <li><a href="#">사진인화</a></li>
+                        <li><a href="#">#굿즈</a></li>
+                        <li><a href="#">홈/리빙</a></li>
+                        <li><a href="#">스티커</a></li>
+                        <li><a href="#">패션의류</a></li>
+                        <li><a href="#">액자</a></li>
+                        <li><a href="#">폰케이스</a></li>
+                        <li><a href="#">생활·문구</a></li>
+                        <li><a href="#">카드</a></li>
+                        <li><a href="#">달력</a></li>
+                        <li><a href="#">액세서리</a></li>
+    </ul>
+  </div>
+</nav>
+
+
+
+  
+
+        <!-- logo -->
+        <a id="main_logo" href="./index.html"><img  src="./img/main_logo.PNG" alt="스냅스"></a>
+
+        <!-- 아이콘 : 사람, 장바구니 -->
+      
+
+         <div class="icon">
+                <ul>
+                    <li class="login-area">
+                      <a href="#"><img class="plple" src="./img/login_icon.png" alt="로그인 아이콘"></a>
+                          <ul class="dropdown">
+                            <li><a href="./shop_login.html">로그인</a></li>
+                            <li><a href="#">회원가입</a></li>
+                          </ul>
+                      </li>
+                
+                      <li class="login-area"><a href="#"><img src="./img/cart_shopping_icon.png" alt="장바구니"></a>
+                        <ul class="dropdown">
+                            <li><a href="#">주문/배송</a></li>
+                            <li><a href="#">취소/환불</a></li>
+                          </ul>
+                      </li>     
+                </ul>
+              <button >관리자모드</button>
+         </div>
+    </header>
+
+ 
+    <!-- aside : 부가 정보, 사이드바, 관련 링크/ 링크복사, 고객센터 -->
+    <aside>
+      <div class="card">
+        <div class="card-inner">
+            <img  class="front" src="./img/link.png" alt="링크복사">
+            <div class="back">
+              <h1>링크복사</h1>
+            </div>
+        </div>
+    </div>
+
+      <div class="card">
+        <div class="card-inner">
+        <img class="front" src="./img/what.png" alt="고객센터">
+        <div class="back">
+          <h1>고객센터</h1>
+        </div>
+        </div>
+      </div>
+    </aside>
+          <!-- Swiper -->
+
+ 
+  <div id="swiper">
+      <div class="swiper mySwiper">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide"><img src="img/coupon.jpg" alt="쿠폰"></div>
+          <div class="swiper-slide"><img src="img/eventBody-2502.jpg" alt="액자"></div>
+          <div class="swiper-slide"><img src="img/potobook.jpg" alt="여행"></div>
+        
+        </div>
+        <div class="swiper-button-next"></div>
+        <div class="swiper-button-prev"></div>
+        <div class="swiper-pagination"></div>
+      </div>
+      
+      <!-- Swiper JS -->
+      <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+      
+      <!-- Initialize Swiper -->
+      <script>
+        var swiper = new Swiper(".mySwiper", {
+          spaceBetween: 30,
+          centeredSlides: true,
+          autoplay: {
+            delay: 2500,
+            disableOnInteraction: false,
+          },
+          pagination: {
+            el: ".swiper-pagination",
+            clickable: true,
+          },
+          navigation: {
+            nextEl: ".swiper-button-next",
+            prevEl: ".swiper-button-prev",
+          },
+        });
+      </script>
+  </div>
+ 
+
+   <!-- section : 구획된 영역, 주제별 콘텐츠 묶음 --> 
+
+ 
+       
+    <!-- main : 주요 콘텐츠, 페이지의 핵심 내용 -->
+    <main>    
+        <!--figure : 삽입된 콘텐츠, 이미지, 도표 등과 설명 포함  -->
+         <!-- figcaption : 콘텐츠 설명, <figure>안의 설명 텍스트-->
+    
+
+             <div class="main1"  >
+                
+                  <div class="item">
+                  <img src="./img/main1.jpg" alt="포토북">
+                   
+                  <div class="overlay">
+                      <h1>당신에게 사진이 많은 건<br>
+                                추억이 많아서예요.</h1>
+                  
+                      <p>저장만 해두기엔 아까운 추억,<br> 잊혀지지 않도록 평생 간직해요.</p> 
+                    <button>자세히보기</button>
+                  </div>
+                 
+                
+                  
+                </div>
+
+              
+               
+                    <div class="item">
+                        <img src="./img/main2.jpg" alt="사진인화">
+                        <div class="overlay">
+                          <h1>책 위에<br> 나만의 이야기가 펼쳐져요.</h1>
+                            <p>간직하고픈 사진을 담아<br> 책상 위 포인트를 완성해요.</p>
+                            
+                        <button>자세히보기</button>
+                        </div>
+                   
+                </div>
+            </div>
+                    
+           
+  
+  
+
+    
+            <div class="main1">
+                <div class="item">
+                <img src="./img/main3.jpg" alt="굿즈">
+                <!-- figcaption : 콘텐츠 설명, <figure>안의 설명 텍스트-->
+                <div class="overlay">
+                  <h1>오직 스냅스에서만!<br>
+                  강력해진 아크릴 굿즈 퀄리티</h1>
+                  <p>표현은 선명하게, 인쇄면은 벗겨지지 않게!<br>
+                  스냅스의 노하우를 담았어요.</p>
+                  <button>자세히보기</button>
+                  </div>
+                  
+                </div>
+              
+        
+                <div class="item">
+                <img src="./img/main4.JPG" alt="의류 라벨 스티커">
+                <!-- figcaption : 콘텐츠 설명, <figure>안의 설명 텍스트-->
+                <div class="overlay">
+                  <h1>패브릭 소재로 어디든 착붙!<br>
+                    의류 라벨 스티커</h1>
+                  <p>물에 잘 젖지 않아 세탁해도 OK<br> 한번 붙여두면 걱정 없어요.</p>
+                  <button>자세히보기</button>
+                  </div>
+                  
+                </div>
+            </div>
+    
+    </main>
+    
+ <!-- article : 독립적인 콘텐츠, 블로그 글, 뉴스 기사 등/ 저작권 상용 목적, 이미지 출처 사이트  -->
+        <article>
+        <h1>🏆 베스트 셀러 굿즈!</h1>
+ 
+
+        <div class="figure">
+         
+          <img src="./img/kiring.png" alt="아크릴 키링">
+         
+         
+       
+         <div class="box">
+            <h2><span>키링</span>은 스냅스 굿즈에서 가장 인기 있는 상품</h2>
+            <p>내가 원하는 이미지를 아크릴에 인쇄하여<br>
+               나만의 키링으로 만들 수 있어<br> 많은 분들에게 사랑을 받고있어요.<br>
+              고리가 있어 파우치나 가방, 에어팟 케이스 등<br> 다양한 곳에 걸어 사용하기 좋답니다.</p>
+          </div>
+
+        </div>
+        
+        <div class="figure">
+          <img src="./img/potocard.jpg" alt="포토카드">
+    
+          <div class="box">
+           
+              <h2><span>포토카드</span>는 굿즈의 기본 템</h2>
+              <p>스냅스 포토카드는 다양한 디자인과 탁월한 색감으로<br>
+                스냅스를 굿즈 맛집으로 불리게 한 제품이에요.
+            
+              </p>
+          </div>  
+        </div>
+
+        <div class="figure">
+       
+            <img src="./img/fanbook.png" alt="팬북">
+        
+            <div class="box">
+              <h2><span>스냅스 팬북</span>으로 만든 최애 화보집</h2>
+                <p>
+                  굿즈 메뉴에서 팬북을 선택한 이후<br>
+                  사이즈와 커버 종류와 커버 코팅 유무, 내지를 선택한 이후<br>
+                  사진을 선택하고 디자인을 선택하면<br> 최애 사진에 어울리는 팬북을 손쉽게 완성해 볼 수 있을 거예요.
+
+                </p>
+            
+            </div>
+          </div>
+
+
+           <div class="figure">
+            <img src="./img/standee.jpg" alt="아크릴 등신대">
+       
+              <div class="box">
+                <h2>책상이나 선반 등에 세워 둘 수 있는 굿즈인 <br><span>아크릴 등신대</span>
+                </h2>
+              <p> 자유로운 사이즈로 제작할 수 있어 앙증맞은 등신대부터<br>
+                크고 웅장한 등신대까지 폭넓게 제작할 수 있답니다.</p>
+               </div>
+          </div>
+
+
+          <div class="figure">
+            <img src="./img/slogan.jpg" alt="슬로건">
+      
+          <div class="box">
+            <h2> 응원 필수 템인 <span>슬로건</span></h2>
+            <p>종이 슬로건뿐만 아니라<br>
+               은색 반사필름 인쇄로 고급스럽게 제작되는 반사 슬로건,<br>
+               반사효과에 컬러를 입혀 더욱 빛나는 매지컬 반사 슬로건,<br>
+               영롱한 홀로그램으로 밝은 곳에서도<br>
+               눈에 확 들어오는 홀로그램 슬로건 등<br>
+               주목도 높은 슬로건을 제작해 볼 수 있어요. </p>
+          </div>
+
+        </div>
+
+
+        </article>
+
+
+
+    <!-- footer : 바닥글, 저작권, 연락처, 사이트 정보 -->
+    <footer>
+      
+
+      <ul class="snaps">
+        <li>회사소개
+          <ul class="webling">
+              <li><a href="#"><img src="./img/webling.JPG" alt="위블링"></a></li>
+              <li><a href="#"><img src="./img/ohprintme.JPG" alt="오프린트미"></a></li>
+              <li><a href="#"><img src="./img/podshop.JPG" alt="pod샵"></a></li>
+          </ul>
+        </li>
+        <li>이용약관</li>
+        <li>개인정보처리방침</li>
+        <li>공지사항</li>
+        <li><button>1:1문의</button></li>
+      </ul>
+      
+        <!-- sns : Instagram , Youtube , twitter -->
+       <div class="sns">
+            <a href=""><img src="./img/instagram_logo_icon.png" alt="인스타그램"></a> 
+            <a href=""><img src="./img/youtube_icon.png" alt="유튜브"></a>
+            <a href=""><img src="./img/sns_social_icon.png" alt="트위터"></a>
+        </div>
+     
+
+
+
+    </footer>
+  <div class="site">
+  <h3>저작권 : 개인 포트폴리오 상용 목적 없음_교육용<br>
+    
+    이미지 출처 사이트 : 스냅스 https://www.snaps.com/ </h3>
+  </div>
+</body>
+</html>
